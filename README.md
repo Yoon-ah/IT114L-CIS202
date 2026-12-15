@@ -1,2 +1,3 @@
 # IT114L-CIS202
-This will be used for the entirety of IT114L
+
+I'm a 2nd year computer science student, and I'll be using this repository for the entirety of IT114L.
